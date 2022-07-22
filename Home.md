@@ -4,4 +4,4 @@ Welcome to the ServiceActor wiki, take a seat!
 
 ## How to
 
-- [How to turn named arguments into positional arguments](https://github.com/sunny/actor/issues/75)
+- [Use positional arguments](https://github.com/sunny/actor/issues/75)
