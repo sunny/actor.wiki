@@ -1,5 +1,7 @@
-Welcome to the ServiceActor wiki!
+Welcome to the ServiceActor wiki, take a seat!
 
-How to:
+![Photo of theater seats](https://user-images.githubusercontent.com/132/78340166-e7567000-7595-11ea-97c0-b3e5da2de7a1.png)
+
+## How to
 
 - [How to turn named arguments into positional arguments](https://github.com/sunny/actor/issues/75)
