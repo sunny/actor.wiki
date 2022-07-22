@@ -4,6 +4,7 @@ Welcome to the ServiceActor wiki, take a seat!
 
 ## How to
 
+- [Accept user prompts](https://github.com/pboling/service_actor-promptable)
 - [Use positional arguments](https://github.com/sunny/actor/issues/75)
 - [Use arguments for dependency injection](https://github.com/sunny/actor/issues/70)
 - [Contribute](https://github.com/sunny/actor/blob/main/CONTRIBUTING.md)
