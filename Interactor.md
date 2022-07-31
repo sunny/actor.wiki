@@ -14,9 +14,8 @@ Some key differences make Actor unique:
   and `include Interactor::Organizer`.
 - Organizers allow lambdas, instance methods, being called multiple times,
   and having conditions.
-- Allows early success with conditions inside organizers.
-- No `before`, `after` and `around` hooks, prefer using `play` with lambdas or
-  overriding `call`.
+- Allows early success with conditions inside “organizers”.
+- No `before` & `after` hooks, prefer using `play`.
 - ~Does not [hide errors when an actor fails inside another
   actor](https://github.com/collectiveidea/interactor/issues/170)~ (finally fixed in Interactor).
 
