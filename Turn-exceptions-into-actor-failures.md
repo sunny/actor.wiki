@@ -18,4 +18,4 @@ actor.success? # => false
 actor.error # => 'Input currency must be included in ["EUR", "USD"] but instead was nil'
 ```
 
-The `fail_on` keyword can be used on any exception you wish to turn into a failure.
+You can use `fail_on` on any exception you wish to turn into a failure.
