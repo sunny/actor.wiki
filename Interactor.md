@@ -19,5 +19,4 @@ Some key differences make Actor unique:
 - ~Does not [hide errors when an actor fails inside another
   actor](https://github.com/collectiveidea/interactor/issues/170)~ (finally fixed in Interactor).
 
-Actor supports mixing actors & interactors when using `play` for a smooth
-migration.
+Actor accepts using Interactor classes when using `play` for a smooth migration.
