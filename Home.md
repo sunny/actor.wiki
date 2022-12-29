@@ -4,12 +4,13 @@ Welcome to the ServiceActor wiki, take a seat!
 
 ## How to
 
-- [[Rename Actor to ApplicationActor|Rename Actor]]
-- [[Turn exceptions into actor failures]]
-- [Accept user prompts](https://github.com/pboling/service_actor-promptable)
-- [Use positional arguments](https://github.com/sunny/actor/issues/75)
-- [Use arguments for dependency injection](https://github.com/sunny/actor/issues/70)
-- [Contribute](https://github.com/sunny/actor/blob/main/CONTRIBUTING.md)
+- [[Rename the Actor class|Rename Actor]] to `ApplicationActor` for example
+- [[Turn exceptions into actor failures]] to use with `result`
+- [Accept user prompts](https://github.com/pboling/service_actor-promptable) for the command-line
+- [Use positional arguments](https://github.com/sunny/actor/issues/75) instead of named arguments
+- [Use dependency injection](https://github.com/sunny/actor/issues/70) by passing lambdas as arguments
+- [Write RSpec specs](https://github.com/sunny/actor/issues/103) to test your actors
+- [Contribute](https://github.com/sunny/actor/blob/main/CONTRIBUTING.md) to the gem
 
 ## Read more
 
