@@ -1,6 +1,8 @@
 This gem is heavily influenced by
 [Interactor](https://github.com/collectiveidea/interactor) ♥.
 
+## Differences
+
 Some key differences make Actor unique:
 
 - Requires documenting arguments with `input` and `output`.
@@ -19,4 +21,6 @@ Some key differences make Actor unique:
 - ~Does not [hide errors when an actor fails inside another
   actor](https://github.com/collectiveidea/interactor/issues/170)~ (finally fixed in Interactor).
 
-Actor accepts using Interactor classes when using `play` for a smooth migration.
+## Migrating from Interactor
+
+Actor accepts using Interactor classes when using `play` for a smooth migration. You can use both gems at the same time in your application.
