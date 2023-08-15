@@ -1,4 +1,4 @@
-Welcome to the ServiceActor wiki, take a seat!
+Welcome to the Actor wiki, take a seat! 🎭
 
 ![Photo of theater seats](https://user-images.githubusercontent.com/132/78340166-e7567000-7595-11ea-97c0-b3e5da2de7a1.png)
 
